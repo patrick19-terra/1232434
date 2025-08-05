@@ -1,0 +1,22 @@
+body
+{
+    background-color: aquamarine;
+}
+iframe
+{
+    width: 100%;
+    height: 500px;
+    border: solid 1px;
+
+}
+nav
+{
+    background-color: rgb(16, 2, 80);
+    text-align: center;
+}
+a:hover
+{
+    color: azure;
+    text-align: right;
+    
+}
